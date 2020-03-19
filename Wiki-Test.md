@@ -20,6 +20,7 @@ sqlite> .exit
 ```
 
  2. Rename and edit `config/parameters.js.dist` into `config/parameters.js`
+ 
  3. Install npm modules
  
  ```
