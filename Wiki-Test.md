@@ -9,22 +9,18 @@ Instructions to run the server locally.
 
 ## Installation
 
- 1. Create database
+ 1. Execute db/\*.sql scripts to create and fill db/vchess.sqlite
 
 ```
+cd server/db
 sqlite3 vchess.sqlite.db
-```
-
- 2. Execute db/\*.sql scripts to create and fill db/vchess.sqlite
-
-```
-$sqlite3
 sqlite> .read create.sql
 sqlite> .read populate.sql
+sqlite> .exit
 ```
 
- 3. Rename and edit config/parameters.js.dist into parameters.js
- 4. npm install
+ 2. Rename and edit config/parameters.js.dist into parameters.js
+ 3. npm install
 
 Then run with the command
 ```
